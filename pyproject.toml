@@ -79,7 +79,7 @@ pre-commit = ">=4.1,<4.7"
 
 pydevd = ">=3.3,<3.6"
 
-pydevd-pycharm = ">=251.17181.23,<254.0.0"
+pydevd-pycharm = ">=251.17181.23,<263.0.0"
 
 # testing
 pytest = ">=8.3.4,<10.0.0"
