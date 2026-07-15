@@ -2592,13 +2592,13 @@ files = [
 
 [[package]]
 name = "pydevd-pycharm"
-version = "253.27642.35"
+version = "262.8665.186"
 description = "PyCharm Debugger (used in PyCharm and PyDev)"
 optional = false
 python-versions = "*"
 groups = ["dev"]
 files = [
-    {file = "pydevd_pycharm-253.27642.35.tar.gz", hash = "sha256:b7fbabdbd93015d5b0ebafd1ee572af8cd3457c3335f3ab517cc0fa47e0e6863"},
+    {file = "pydevd_pycharm-262.8665.186.tar.gz", hash = "sha256:3ddd0a6250eb168e6cc93c5f4bb225eb8463cea2d28041ff35ff340b824b75e9"},
 ]
 
 [[package]]
@@ -3522,4 +3522,4 @@ sqlcipher = ["sqlcipher3-binary"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.13"
-content-hash = "a0749581fb314ea312627c965cca53ad350accb29dc288cbd01dab2a4da7ee3e"
+content-hash = "9420b67fdf3d86264e792b0df8b41e51228a73695fe004a75a26d79c8646200b"
