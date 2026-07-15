@@ -1,0 +1,16 @@
+label: "Universidad_Emisora_v3"
+inbound-transport:
+  - [http, 0.0.0.0, 8000]
+outbound-transport: http
+endpoint: https://pozzolanic-homer-undeceptively.ngrok-free.dev
+admin: [0.0.0.0, 8001]
+admin-insecure-mode: true
+genesis-url: https://test.bcovrin.vonx.io/genesis
+wallet-type: askar
+wallet-name: universidad_wallet_v3
+wallet-key: clave_secreta_estudio_v5
+auto-provision: true
+seed: "0000000000000000000000000Uni_001"
+ledger-keepalive: 10
+auto-accept-invites: true
+auto-accept-requests: true
